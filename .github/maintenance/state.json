@@ -35,6 +35,13 @@
       "published_date": "2026-11-26",
       "published_at": "2026-11-25T23:41:09.151450+00:00",
       "source_commit": "15984c1a41e007f7842e27634cca1eade1ba7cb0"
+    },
+    {
+      "id": "build-custom-practice",
+      "slot": 16,
+      "published_date": "2026-11-29",
+      "published_at": "2026-11-28T22:10:02.939395+00:00",
+      "source_commit": "30607f14dae75cc766ccc77ad75e8282e947f9d2"
     }
   ]
 }
