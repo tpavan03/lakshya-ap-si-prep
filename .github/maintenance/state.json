@@ -49,6 +49,13 @@
       "published_date": "2026-12-02",
       "published_at": "2026-12-02T13:08:48.999385+00:00",
       "source_commit": "7989773c583f2ab33fe95c96b1d43e1bf138ad51"
+    },
+    {
+      "id": "paper-provenance-before-practice",
+      "slot": 22,
+      "published_date": "2026-12-05",
+      "published_at": "2026-12-04T22:35:15.256661+00:00",
+      "source_commit": "ab1adf44c3d1eb41cb24f7a58506a85511c1c285"
     }
   ]
 }
