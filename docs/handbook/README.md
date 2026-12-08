@@ -3,7 +3,7 @@
 Source-checked guides for the current project. See [the maintenance campaign](../maintenance-campaign.md) for the schedule, scope and stop controls.
 
 <!-- maintenance:begin -->
-Published guides: **8 / 27**.
+Published guides: **9 / 27**.
 
 | Guide | Status |
 | --- | --- |
@@ -15,7 +15,7 @@ Published guides: **8 / 27**.
 | [Build a focused custom practice session](build-custom-practice.md) | Published 2026-11-29 |
 | [Turn saved questions and mistakes into revision](saved-questions-and-mistakes.md) | Published 2026-12-02 |
 | [Check paper provenance before starting a PYQ](paper-provenance-before-practice.md) | Published 2026-12-05 |
-| Distinguish keyed paper attempts from manual review | Queued |
+| [Distinguish keyed paper attempts from manual review](paper-attempts-and-manual-review.md) | Published 2026-12-08 |
 | Use descriptive writing without losing drafts | Queued |
 | Separate account sync from device-only progress | Queued |
 | Export and restore both exam histories | Queued |

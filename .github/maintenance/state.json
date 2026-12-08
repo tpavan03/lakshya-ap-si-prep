@@ -56,6 +56,13 @@
       "published_date": "2026-12-05",
       "published_at": "2026-12-04T22:35:15.256661+00:00",
       "source_commit": "ab1adf44c3d1eb41cb24f7a58506a85511c1c285"
+    },
+    {
+      "id": "paper-attempts-and-manual-review",
+      "slot": 25,
+      "published_date": "2026-12-08",
+      "published_at": "2026-12-08T04:28:06.011704+00:00",
+      "source_commit": "ff4789c407fa2f4e9f5ab8c609b25fe3295fcaef"
     }
   ]
 }
