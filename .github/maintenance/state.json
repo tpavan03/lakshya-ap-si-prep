@@ -63,6 +63,13 @@
       "published_date": "2026-12-08",
       "published_at": "2026-12-08T04:28:06.011704+00:00",
       "source_commit": "ff4789c407fa2f4e9f5ab8c609b25fe3295fcaef"
+    },
+    {
+      "id": "descriptive-writing-drafts",
+      "slot": 28,
+      "published_date": "2026-12-11",
+      "published_at": "2026-12-10T18:30:46.321589+00:00",
+      "source_commit": "cd36264e3ab6fae59c9583a09f83ddd4f7b06dec"
     }
   ]
 }
