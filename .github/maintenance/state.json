@@ -70,6 +70,13 @@
       "published_date": "2026-12-11",
       "published_at": "2026-12-10T18:30:46.321589+00:00",
       "source_commit": "cd36264e3ab6fae59c9583a09f83ddd4f7b06dec"
+    },
+    {
+      "id": "account-sync-and-device-mode",
+      "slot": 34,
+      "published_date": "2026-12-17",
+      "published_at": "2026-12-16T22:39:38.780122+00:00",
+      "source_commit": "12a2854ea14b4ab293203f27b51b4d941fed909e"
     }
   ]
 }

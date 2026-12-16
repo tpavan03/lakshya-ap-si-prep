@@ -3,7 +3,7 @@
 Source-checked guides for the current project. See [the maintenance campaign](../maintenance-campaign.md) for the schedule, scope and stop controls.
 
 <!-- maintenance:begin -->
-Published guides: **10 / 27**.
+Published guides: **11 / 27**.
 
 | Guide | Status |
 | --- | --- |
@@ -17,7 +17,7 @@ Published guides: **10 / 27**.
 | [Check paper provenance before starting a PYQ](paper-provenance-before-practice.md) | Published 2026-12-05 |
 | [Distinguish keyed paper attempts from manual review](paper-attempts-and-manual-review.md) | Published 2026-12-08 |
 | [Use descriptive writing without losing drafts](descriptive-writing-drafts.md) | Published 2026-12-11 |
-| Separate account sync from device-only progress | Queued |
+| [Separate account sync from device-only progress](account-sync-and-device-mode.md) | Published 2026-12-17 |
 | Export and restore both exam histories | Queued |
 | Review performance in the correct exam context | Queued |
 | Use learning chapters alongside timed practice | Queued |
