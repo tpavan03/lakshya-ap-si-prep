@@ -3,7 +3,7 @@
 Source-checked guides for the current project. See [the maintenance campaign](../maintenance-campaign.md) for the schedule, scope and stop controls.
 
 <!-- maintenance:begin -->
-Published guides: **11 / 27**.
+Published guides: **12 / 27**.
 
 | Guide | Status |
 | --- | --- |
@@ -18,7 +18,7 @@ Published guides: **11 / 27**.
 | [Distinguish keyed paper attempts from manual review](paper-attempts-and-manual-review.md) | Published 2026-12-08 |
 | [Use descriptive writing without losing drafts](descriptive-writing-drafts.md) | Published 2026-12-11 |
 | [Separate account sync from device-only progress](account-sync-and-device-mode.md) | Published 2026-12-17 |
-| Export and restore both exam histories | Queued |
+| [Export and restore both exam histories](export-and-restore-progress.md) | Published 2026-12-20 |
 | Review performance in the correct exam context | Queued |
 | Use learning chapters alongside timed practice | Queued |
 | Validate editorial question and archive changes | Queued |

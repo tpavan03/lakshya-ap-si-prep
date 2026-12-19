@@ -77,6 +77,13 @@
       "published_date": "2026-12-17",
       "published_at": "2026-12-16T22:39:38.780122+00:00",
       "source_commit": "12a2854ea14b4ab293203f27b51b4d941fed909e"
+    },
+    {
+      "id": "export-and-restore-progress",
+      "slot": 37,
+      "published_date": "2026-12-20",
+      "published_at": "2026-12-19T19:09:05.892198+00:00",
+      "source_commit": "459e3f225fc38be2d2e58b4f0a2dc4a7d5b91191"
     }
   ]
 }
