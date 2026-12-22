@@ -3,7 +3,7 @@
 Source-checked guides for the current project. See [the maintenance campaign](../maintenance-campaign.md) for the schedule, scope and stop controls.
 
 <!-- maintenance:begin -->
-Published guides: **12 / 27**.
+Published guides: **13 / 27**.
 
 | Guide | Status |
 | --- | --- |
@@ -19,7 +19,7 @@ Published guides: **12 / 27**.
 | [Use descriptive writing without losing drafts](descriptive-writing-drafts.md) | Published 2026-12-11 |
 | [Separate account sync from device-only progress](account-sync-and-device-mode.md) | Published 2026-12-17 |
 | [Export and restore both exam histories](export-and-restore-progress.md) | Published 2026-12-20 |
-| Review performance in the correct exam context | Queued |
+| [Review performance in the correct exam context](performance-review-with-context.md) | Published 2026-12-23 |
 | Use learning chapters alongside timed practice | Queued |
 | Validate editorial question and archive changes | Queued |
 | Recognise the severe AP SI question bank | Queued |

@@ -84,6 +84,13 @@
       "published_date": "2026-12-20",
       "published_at": "2026-12-19T19:09:05.892198+00:00",
       "source_commit": "459e3f225fc38be2d2e58b4f0a2dc4a7d5b91191"
+    },
+    {
+      "id": "performance-review-with-context",
+      "slot": 40,
+      "published_date": "2026-12-23",
+      "published_at": "2026-12-22T20:53:23.497878+00:00",
+      "source_commit": "0ca5c25855d360f4e42bd8e34221589ffe3fb253"
     }
   ]
 }
