@@ -3,7 +3,7 @@
 Source-checked guides for the current project. See [the maintenance campaign](../maintenance-campaign.md) for the schedule, scope and stop controls.
 
 <!-- maintenance:begin -->
-Published guides: **13 / 27**.
+Published guides: **14 / 27**.
 
 | Guide | Status |
 | --- | --- |
@@ -20,7 +20,7 @@ Published guides: **13 / 27**.
 | [Separate account sync from device-only progress](account-sync-and-device-mode.md) | Published 2026-12-17 |
 | [Export and restore both exam histories](export-and-restore-progress.md) | Published 2026-12-20 |
 | [Review performance in the correct exam context](performance-review-with-context.md) | Published 2026-12-23 |
-| Use learning chapters alongside timed practice | Queued |
+| [Use learning chapters alongside timed practice](learning-chapters-and-sources.md) | Published 2026-12-26 |
 | Validate editorial question and archive changes | Queued |
 | Recognise the severe AP SI question bank | Queued |
 | Understand how AP SI sets choose their difficulty mix | Queued |

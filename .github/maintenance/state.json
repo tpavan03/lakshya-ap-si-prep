@@ -91,6 +91,13 @@
       "published_date": "2026-12-23",
       "published_at": "2026-12-22T20:53:23.497878+00:00",
       "source_commit": "0ca5c25855d360f4e42bd8e34221589ffe3fb253"
+    },
+    {
+      "id": "learning-chapters-and-sources",
+      "slot": 43,
+      "published_date": "2026-12-26",
+      "published_at": "2026-12-25T20:38:02.301470+00:00",
+      "source_commit": "6522aa872f724c449b6f4cf67e26509c4d5848fc"
     }
   ]
 }
